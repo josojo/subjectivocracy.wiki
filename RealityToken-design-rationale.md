@@ -9,12 +9,11 @@ When it comes to information, it is getting hairy, because even in our good old 
 Unfortunately, there are no very save game-theoretical approaches to decide on a blockchain, whether an information was provided correctly. Most methods, as the one proposed by Augur can not overcome the fact that the incentives to provide correct information, are always smaller than all the combined gains an attacker could have by introducing wrong information. The ultimate oracle might be the only viable, but still very questionable solution to this problem. Since we can not uniquely decide on the correctness, we have to allow different subjectivities and make the smart contracts on the blockchain dealing with these different subjectivities.
 
 Having these thoughts in mind, we write down the very basic requirements for an oracle-system:
+* system needs to support different subjective point of view and the system needs to be neutral to all existing subjectivities (in the sense that it is not giving an advantage for existing ones over new ones.) 
 
-1 system needs to support different subjective point of view and the system needs to be neutral to all existing subjectivities (in the sense that it is not giving an advantage for existing ones over new ones.) 
+* for each category of information there should be a process defined for retrieving information and deciding about its correctness. There should be no hindering factors for this process to evolve in each information category separately. 
 
-2 for each category of information there should be a process defined for retrieving information and deciding about its correctness. There should be no hindering factors for this process to evolve in each information category separately. 
-
-3 there should be a metric grading the "truthfulness" of a subjectivity, but this metric is not obligating anyone at any point of time to join a specific subjectivity
+* there should be a metric grading the "truthfulness" of a subjectivity, but this metric is not obligating anyone at any point of time to join a specific subjectivity
 
 Fortunately, such a system can be built on blockchains using a token model. We call the token RealityToken. This token can be used to ask specific questions to the system via a smart contract system for a small fee. Every day a new "block of answers" is getting appended to the RealityTokensystem. The block contains all the answers to the questions asked and answerable for the system. In case of a disagreement about the answers, people are free to add other "Block of Answer" to the system on a new branch, representing a different subjectivity. Via this branching mechanism, we can ensure that there is always at least on "truthful block of answer". Fortunately, we do not have any technical issues associated with forkings, since this is just a fork inside of a VM of a blockchain and the VM in the blockchain itself makes sure that there are no attack possibilities as you have with normal forks. With this branching approach, we ensure the first hard requirement of the oracle system.
  ![](https://prnt.sc/gza4bw)
