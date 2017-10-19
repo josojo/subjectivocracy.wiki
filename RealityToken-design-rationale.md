@@ -16,7 +16,7 @@ Having these thoughts in mind, we write down the very basic requirements for an 
 * there should be a metric grading the "truthfulness" of a subjectivity, but this metric is not obligating anyone at any point of time to join a specific subjectivity
 
 Fortunately, such a system can be built on blockchains using a token model. We call the token RealityToken. This token can be used to ask specific questions to the system via a smart contract system for a small fee. Every day a new "block of answers" is getting appended to the RealityTokensystem. The block contains all the answers to the questions asked and answerable for the system. In case of a disagreement about the answers, people are free to add other "Block of Answer" to the system on a new branch, representing a different subjectivity. Via this branching mechanism, we can ensure that there is always at least on "truthful block of answer". Fortunately, we do not have any technical issues associated with forkings, since this is just a fork inside of a VM of a blockchain and the VM in the blockchain itself makes sure that there are no attack possibilities as you have with normal forks. With this branching approach, we ensure the first hard requirement of the oracle system.
- ![Figure1](https://prnt.sc/gza4bw)
+ 
 [[https://github.com/josojo/subjectivocracy/raw/master/docs/images/MainChain.png]]
 
 
@@ -25,6 +25,8 @@ Now we need to make sure about the second hard requirement:
 
 For this, we are making our RealityToken a hierarchical token. We allow the creation of subchain in the RealityTokensystem. These subchains define a category of information to serve. They can also define explicit rules on which kind of information can be retrieved and by which process this information will be retrieved. Each subchain is free to implement their own process on how to define new "Block of Answers" and how to find consensus branching these blocks. RealityTokens can be deposited into the subchain and be used there. The mainchain of the RealityTokens will watch the subchains and judge about their correctness by including the leading branch of the subchain to its new branches. People can withdraw the RealityTokens from a branch "A" of the subchain on all branches of the mainchain, where the branch A is acknowledged as the leading branch of the subchain. In the following picture, we show the broad principle:  
 ![](https://prnt.sc/gzadno)
+
+[[https://github.com/josojo/subjectivocracy/raw/master/docs/images/Subchains.png]]
 
 ## Applications enabled via RealityToken
 - derivatives, insurances in general, real estate swaps, ens in a better way, realityCheck
