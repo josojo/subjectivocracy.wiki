@@ -15,11 +15,12 @@ Having these thoughts in mind, we write down the very basic requirements for an 
 
 * there should be a metric grading the "truthfulness" of a subjectivity, but this metric is not obligating anyone at any point of time to join a specific subjectivity
 
+### Frist Criteria:
 Fortunately, such a system can be built on blockchains using a token model. We call the token RealityToken. This token can be used to ask specific questions to the system via a smart contract system for a small fee. Every day a new "block of answers" is getting appended to the RealityTokensystem. The block contains all the answers to the questions asked and answerable for the system. In case of a disagreement about the answers, people are free to add other "Block of Answer" to the system on a new branch, representing a different subjectivity. Via this branching mechanism, we can ensure that there is always at least on "truthful block of answer". Fortunately, we do not have any technical issues associated with forkings, since this is just a fork inside of a VM of a blockchain and the VM in the blockchain itself makes sure that there are no attack possibilities as you have with normal forks. With this branching approach, we ensure the first hard requirement of the oracle system.
  
 [[https://github.com/josojo/subjectivocracy/raw/master/docs/images/MainChain.png]]
 
-
+### Second Criteria:
 Now we need to make sure about the second hard requirement:
 2 for each category of information there should be a process defined for retrieving information and deciding about its correctness. There should be no hindering factors for this process to evolve in each information category separately. 
 
@@ -27,8 +28,25 @@ For this, we are making our RealityToken a hierarchical token. We allow the crea
 ![](https://prnt.sc/gzadno)
 
 [[https://github.com/josojo/subjectivocracy/raw/master/docs/images/Subchains.png]]
+The significant advantage of having this subchain construction is that they can have very different characteristics making them adjustable for each application. One of the most favorable characteristics will probably to have subchains, which do branch rarely to enhance usability and stability in the system.
 
+### Third Criteria:
+The best criteria for a success of a subjectivitybranch would be a general user acceptance rate. But since this is very hard to determine, probably the price of the RealityTokens on a branch will serve as a good metric. The RealityToken will have a price since it provides 2 services, which go hand in hand:
+1. It represents "truthful" information
+2. It is the only token, which can be used as collateral to hedge with the "truthful" information.
+
+
+ 
 ## Applications enabled via RealityToken
+
+### RealityCheck
+
+### Market on Information
+The category contains a lot of applications: Prediction markets, derivatives markets and financial security markets in general, customer insurance, you name it.
+
+ 
+### Stable coins:
+
 - derivatives, insurances in general, real estate swaps, ens in a better way, realityCheck
 
 
