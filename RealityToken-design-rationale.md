@@ -1,0 +1,34 @@
+## Oracle solutions 
+In order to enable public blockchains to unfold their full potential, we need to reflect our reality in the blockchain and link them. Our real-world information needs to be processed by the blockchain to enable very important financial applications as stable coins, derivate products, and real estate swaps on a broader scale and to enable non-financial applications as countering fake news or incentivation games for real-world action.
+All the following ideas are inspired by the paper of Emdund Edgar.
+
+
+## Subjetivocray with RealityTokens
+When it comes to information, it is getting hairy, because even in our good old analog world, we could not figure out easily, whether a piece of information is correct or not. Depending on the category of information, it could be very easy to determine its correctness or very hard. Also, information correctness can evolve over time. E.g the statement: " the world is a plane" was very hard to disproof in the ancient time, but today it is very easy to prove. Hence, a blockchain cannot always assure an information correctness, but sometimes it is limited to store whether an information was retrieved in a correct process. 
+
+Unfortunately, there are no very save game-theoretical approaches to decide on a blockchain, whether an information was provided correctly. Most methods, as the one proposed by Augur can not overcome the fact that the incentives to provide correct information, are always smaller than all the combined gains an attacker could have by introducing wrong information. The ultimate oracle might be the only viable, but still very questionable solution to this problem. Since we can not uniquely decide on the correctness, we have to allow different subjectivities and make the smart contracts on the blockchain dealing with these different subjectivities.
+
+Having these thoughts in mind, we write down the very basic requirements for an oracle-system:
+*- system needs to support different subjective point of view and the system needs to be neutral to all existing subjectivities (in the sense that it is not giving an advantage for existing ones over new ones.) 
+*- for each category of information there should be a process defined for retrieving information and deciding about its correctness. There should be no hindering factors for this process to evolve in each information category separately. 
+*- there should be a metric grading the "truthfulness" of a subjectivity, but this metric is not obligating anyone at any point of time to join a specific subjectivity
+
+Fortunately, such a system can be built on blockchains using a token model. We call the token RealityToken. This token can be used to ask specific questions to the system via a smart contract system for a small fee. Every day a new "block of answers" is getting appended to the RealityTokensystem. The block contains all the answers to the questions asked and answerable for the system. In case of a disagreement about the answers, people are free to add other "Block of Answer" to the system on a new branch, representing a different subjectivity. Via this branching mechanism, we can ensure that there is always at least on "truthful block of answer". Fortunately, we do not have any technical issues associated with forkings, since this is just a fork inside of a VM of a blockchain and the VM in the blockchain itself makes sure that there are no attack possibilities as you have with normal forks. With this branching approach, we ensure the first hard requirement of the oracle system.
+ ![](https://prnt.sc/gza4bw)
+
+Now we need to make sure about the second hard requirement:
+*-for each category of information there should be a process defined for retrieving information and deciding about its correctness. There should be no hindering factors for this process to evolve in each information category separately. 
+
+For this, we are making our RealityToken a hierarchical token. We allow the creation of subchain in the RealityTokensystem. These subchains define a category of information to serve. They can also define explicit rules on which kind of information can be retrieved and by which process this information will be retrieved. Each subchain is free to implement their own process on how to define new "Block of Answers" and how to find consensus branching these blocks. RealityTokens can be deposited into the subchain and be used there. The mainchain of the RealityTokens will watch the subchains and judge about their correctness by including the leading branch of the subchain to its new branches. People can withdraw the RealityTokens from a branch "A" of the subchain on all branches of the mainchain, where the branch A is acknowledged as the leading branch of the subchain. In the following picture, we show the broad principle:  
+![](https://prnt.sc/gzadno)
+
+## Applications enabled via RealityToken
+- derivatives, insurances in general, real estate swaps, ens in a better way, realityCheck
+
+
+## General set-up of RealityTokens
+
+## Sub-Chains for specific applications
+
+## Scalable subchains with Plasma-technology.
+
