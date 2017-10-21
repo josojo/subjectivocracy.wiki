@@ -30,14 +30,16 @@ The significant advantage of having this subchain construction is that subchains
 
 ### Third Criteria:
 The best criteria for a success of a subjectivitybranch would be a general user acceptance rate. But since this is very hard to determine, probably the price of the RealityTokens on a branch will serve as a good metric. The RealityToken will have value since it provides 2 services, which go hand in hand:
-1. It represents "truthful" information
+1. It connects the blockchain system with outside information in a non-gameable way.
 2. It is the only token, which can be used as collateral to hedge with the "truthful" information.
+Thereby, realityTokens allow building many new applications requiring information and uses these to develop its own network effect.
 
 The second point will help a lot to create value. RealityTokens are the only way to hedge, i.e. bet in any market on an information outcome. These bets can be derivative markets, insurances or any other kind of security. RealityTokens are the only possible collateral since the markets or insurance contracts need to payout the collateral on each subjectiivty branch out differently according to the branches information. Hence a possible collateral token needs to forked for each branch. Thus the only viable collateral token is the RealityToken.
  
 The first point is a shift in the industry. Usually, tokens as Bitcoin or Ethereum have value because of the utility they provide by offering new blockchain techniques. RealityTokens do not provide utility, because of their technique, but the information they are holding.
-One might criticize that the information is copyable from one RealityToken to another, but so you can copy the techniques used by Bitcoin or Ethereum. The decisive factor is the network effect a new method is able to build around its technology. This is true for Bitcoin, Ethereum and RealityTokens.
-While looking into its applications, it will get more obivous, why a RealityToken will hold value.
+One might criticize that the information is copyable from one RealityToken to another, but so you can copy the techniques used by Bitcoin or Ethereum. The decisive factor is the network effect a new method is able to build around its usefulness. This is true for Bitcoin, Ethereum and RealityTokens.
+
+While looking into its applications in the next section, it will get more obvious, why a RealityToken will hold value.
  
 ## Applications enabled via RealityToken
 
