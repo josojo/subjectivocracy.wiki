@@ -13,7 +13,7 @@ Having these thoughts in mind, we write down the very basic requirements for an 
 
 * for each category of information there should be a process defined for retrieving information and deciding about its correctness. There should be no hindering factors for this process to evolve in time.
 
-* there needs to be a metric grading the "truthfulness" of a subjectivity, but this metric is not obligating anyone at any point of time to join a specific subjectivity
+* there needs to be a metric grading the "truthfulness" of a subjectivity, but this metric is not obligating anyone to join a specific subjectivity
 
 ### Frist Criteria:
 Fortunately, such a system can be built on blockchains using a token model. We call the token RealityToken. This token can be used to ask specific questions to the system via a smart contract system for a small fee. Every day a new "block of answers" is getting appended to the RealityTokensystem. The block contains the answers to the questions asked and answerable for the system. In case of a disagreement about the answers, people are free to add other "Block of Answer" to the system on a new branch, representing a different subjectivity. Also leaving out answers for undecidable questions is a viable strategy. Via this branching mechanism, we can ensure that there is always at least one "truthful Block of Answer". Fortunately, we do not have any technical issues associated with forkings, since this is just a fork inside of a VM of a blockchain and the VM in the blockchain itself makes sure that there are no attack possibilities as you have with normal forks. With this branching approach, we ensure the first hard requirement of the oracle system.
