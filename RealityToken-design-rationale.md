@@ -11,7 +11,7 @@ Unfortunately, there are no safe game-theoretical approaches to decide on a bloc
 Having these thoughts in mind, we write down the very basic requirements for an oracle-system:
 * system needs to support different subjective point of views and the system needs to be neutral to all existing subjectivities (in the sense that it is not giving an advantage for existing ones over new ones.) 
 
-* for each category of information there should be a process defined for retrieving information and deciding about its correctness. There should be no hindering factors for this process to evolve in each information category separately. 
+* for each category of information there should be a process defined for retrieving information and deciding about its correctness. There should be no hindering factors for this process to evolve in time.
 
 * there needs to be a metric grading the "truthfulness" of a subjectivity, but this metric is not obligating anyone at any point of time to join a specific subjectivity
 
