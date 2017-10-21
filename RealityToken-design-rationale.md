@@ -26,7 +26,7 @@ For this, we are making our RealityToken a hierarchical token. We allow the crea
 ![](https://prnt.sc/gzadno)
 
 [[https://github.com/josojo/subjectivocracy/raw/master/docs/images/Subchains.png]]
-The significant advantage of having this subchain construction is that they can have very different characteristics making them adjustable for each application. One of the most favorable characteristics will probably to have subchains, which do branch rarely to enhance usability and stability in the system.
+The significant advantage of having this subchain construction is that subchains can have very different characteristics making them adjustable for each application. For example, one desirable subchain would provide only information, where it is easy to judge about their correctness. The big advantage is that such a subchain would fork rarely and hence would enhance usability and stability in the system.
 
 ### Third Criteria:
 The best criteria for a success of a subjectivitybranch would be a general user acceptance rate. But since this is very hard to determine, probably the price of the RealityTokens on a branch will serve as a good metric. The RealityToken will have value since it provides 2 services, which go hand in hand:
