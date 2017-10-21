@@ -1,6 +1,6 @@
 ## Oracle solutions 
-In order to enable public blockchains to unfold their full potential, we need to reflect our reality in the blockchain and link them. Our real-world information needs to be processed by the blockchain to enable very important financial applications as stable coins, derivate products, and real estate swaps on a broader scale and to enable non-financial applications as countering fake news or incentivation games for real-world action.
-All the following ideas are inspired by the paper of Emdund Edgar.
+In order to enable public blockchains to unfold their full potential, we need to link facts from our reality to the blockchain. Having reliable real-world information on the blockchain will be the enabler for huge a industries to grow. Decentralized applications as fact comparisons tool, derivate products, stable coins and real estate swaps are only the top of the enabled iceberg.
+Linking information to blockchains trustfully seems to be one of the hardest challenges. It seemed one of the toughest challenges until the strange concept of [subjectivocracy](https://github.com/realitykeys/subjectivocracy/blob/master/whitepaper.md) was board on the table. In the following wiki, I would like to explain a possible design rationale for the RealityToken.
 
 
 ## Subjetivocray with RealityTokens
