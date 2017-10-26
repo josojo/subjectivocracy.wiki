@@ -27,6 +27,7 @@ For this, we are making our RealityToken a hierarchical token. We allow the crea
 ![](https://prnt.sc/gzadno)
 
 [[https://github.com/josojo/subjectivocracy/raw/master/docs/images/Subchains.png]]
+
 The significant advantage of having this subchain construction is that subchains can have very different characteristics making them adjustable for each application. For example, one desirable subchain would provide only information, where it is easy to judge about their correctness. The big advantage is that such a subchain would fork rarely and hence would enhance usability and stability in the system.
 
 ### Third Criteria:
@@ -53,11 +54,19 @@ The project is very exciting since these simple question asked to the system, wi
 The category contains a lot of applications: Prediction markets, derivatives markets and financial security markets in general, customer insurance, you name it.
 We are describing here exemplary a prediction market.
 
-Prediction markets need an oracle giving the final resolution, on which all trades are settled. 
+Prediction markets need an oracle giving the final resolution, on which all trades are settled. This oracle will be a subchain of the RealityToken. Then people can make bets in the market using RealityTokens as collateral:
+[[https://github.com/josojo/subjectivocracy/raw/master/docs/images/RealityToken&PM_1.png]]
+
+If there is some wrong information introduced into the system, a Fisherman will see this and alarm the RealityToken subchain. In a defined escalation process of the RealityToken subchain, people will vote according to the process about the correctness about the information feed. If there is enough controversy, the sub chain will fork and people bet in the escalation process will receive additional coins in the chain they voted for. 
+[[https://github.com/josojo/subjectivocracy/raw/master/docs/images/ReailityToken&PM_2.png]]
+Now the crucial design strategy is that the market will not decide which fork is the correct one. The market itself will be totally agnostic. It will resolve for each fork the collaterals according to the information this branch contains.
+[[https://github.com/josojo/subjectivocracy/raw/master/docs/images/RealityToken&PM_3.png]]
+The crucial point: Since the RealityToken fork containing the "truthful" information will have kept its value, the market will resolve the valuable collateral with the right information.
+
  
 ### Stable coins:
 Currently, collateralized oracles are not yet live, since there is simply no trustful source of a price feed between the collateral and the stable coin. But with realityTokens, this would change. In some realityToken branch, there will always the truthful information about the correct price. Because it has the right price feed, it will eventually also be adapted by "nearly" all subjectivities. 
-Also note that a collateralized stable coin does not need price feeds up to the 10th decimal place. In most models, it is enough to simply have a fairly accurate price feed and collaterals will make sure that they are not margin called based on this price feed.
+Also, note that a collateralized stable coin does not need price feeds up to the 10th decimal place. In most models, it is enough to simply have a fairly accurate price feed and collaterals will make sure that they are not margin called based on this price feed.
 
 ## ens
 The problem with the current ens approach is that many names are squatted. With a realityToken approach, one could propose forks of the ens address owners, where companies/persons/NGOs are getting their name by taking it from a squatter. Depending on the evaluations of the crowd about the fairness of this fork, these forks could be adopted by the masses. 
