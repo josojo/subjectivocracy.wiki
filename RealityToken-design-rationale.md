@@ -46,15 +46,21 @@ While looking into its applications in the next section, it will get more obviou
 ## Applications enabled via RealityToken
 
 ### RealityCheck
+RealityCheck has the vision to answer in decentralized manner questions about our real world. By bonding a stake to an answer, one can increase the answers credibility. Combining this bonding with a realityToken concept is very powerful since removes the need of a central arbitrator.
+The project is very exciting since these simple question asked to the system, will probably be already enough to create different subjectivities in different nations. Comparing these subjectivities will reveal a lot about the societies we are living in.
 
 ### Market on Information
 The category contains a lot of applications: Prediction markets, derivatives markets and financial security markets in general, customer insurance, you name it.
+We are describing here exemplary a prediction market.
 
+Prediction markets need an oracle giving the final resolution, on which all trades are settled. 
  
 ### Stable coins:
+Currently, collateralized oracles are not yet live, since there is simply no trustful source of a price feed between the collateral and the stable coin. But with realityTokens, this would change. In some realityToken branch, there will always the truthful information about the correct price. Because it has the right price feed, it will eventually also be adapted by "nearly" all subjectivities. 
+Also note that a collateralized stable coin does not need price feeds up to the 10th decimal place. In most models, it is enough to simply have a fairly accurate price feed and collaterals will make sure that they are not margin called based on this price feed.
 
-- derivatives, insurances in general, real estate swaps, ens in a better way, realityCheck
-
+## ens
+The problem with the current ens approach is that many names are squatted. With a realityToken approach, one could propose forks of the ens address owners, where companies/persons/NGOs are getting their name by taking it from a squatter. Depending on the evaluations of the crowd about the fairness of this fork, these forks could be adopted by the masses. 
 
 ## General set-up of RealityTokens
 
