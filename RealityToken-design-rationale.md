@@ -1,6 +1,7 @@
 ## Oracle solutions 
-In order to enable public blockchains to unfold their full potential, we need to link facts from our reality to the blockchain. Having reliable real-world information on the blockchain will be the enabler for the industry to grow. Decentralized applications as fact comparisons tool, derivate products, stable coins and real estate swaps would only be the top of the enabled iceberg.
-Linking information to blockchains trustfully seems to be one of the hardest challenges. Due to the very nature of information, we probably have to use unusual concepts as [subjectivocracy](https://github.com/realitykeys/subjectivocracy/blob/master/whitepaper.md). In the following wiki, we will explain a possible design rationale for the RealityToken.
+
+In this wiki I am giving a design rationale for a very decentralized oracle system providing real world information for blockchain applications. The design is built with the ideas of subjectivocray in mind by introducing realityTokens. Basically, any oracle service can introduce information to the blockchain system and if this information is incorrect in one own subjective view, one introduces his own subjective information to the system on another branch of this realityToken. Hence one RealityToken branch will always contain the right information and thus bring valid information to the system. Of course this basic, very valuable prinicple is modified to get a stable, reliable and user-friendly RealityToken, which will allow us to build so many useful applications. The power of subjectivocray is that it is very decentralized and hence very secure. Also it does not force anybody into a particular system, but still will build a strong network.
+The systems, which I am describe have been touched in this  [subjectivocracy](https://github.com/realitykeys/subjectivocracy/blob/master/whitepaper.md) and here [Vitalik blog](https://blog.ethereum.org/2015/02/14/subjectivity-exploitability-tradeoff/)
 
 
 ## Subjetivocray with RealityTokens
@@ -15,6 +16,9 @@ Having these thoughts in mind, we write down the very basic requirements for an 
 * for each category of information there should be a process defined for retrieving information and deciding about its correctness. There should be no hindering factors for this process to evolve in time.
 
 * there needs to be a metric grading the "truthfulness" of a subjectivity, but this metric is not obligating anyone to join a specific subjectivity
+
+*In order to prevent massive cognitive load and storage bloat, it is crucial for the set of subjectively-decided decisions to be as small as possible.
+
 
 ### Frist Criteria:
 Fortunately, such a system can be built on blockchains using a token model. We call the token RealityToken. This token can be used to ask specific questions to the system via a smart contract system for a small fee. Every day a new "block of answers" is getting appended to the RealityTokensystem. The block contains the answers to the questions asked and answerable for the system. In case of a disagreement about the answers, people are free to add other "Block of Answer" to the system on a new branch, representing a different subjectivity. Also leaving out answers for undecidable questions is a viable strategy. Via this branching mechanism, we can ensure that there is always at least one "truthful Block of Answer". Fortunately, we do not have any technical issues associated with forkings, since this is just a fork inside of a VM of a blockchain and the VM in the blockchain itself makes sure that there are no attack possibilities as you have with normal forks. With this branching approach, we ensure the first hard requirement of the oracle system.
