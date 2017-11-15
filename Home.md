@@ -6,4 +6,4 @@ Here is a list of important papers:
 
 2. RealityCoin Design rationale
 
-3. Critique on existing oracle solutions
+3. Subjectivocracy as government method for contract updates
