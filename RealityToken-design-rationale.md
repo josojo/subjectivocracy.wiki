@@ -188,3 +188,4 @@ Nearly all mentioned applications of RealityTokens need to lock down many Realit
 
 ## Conclusion
 Subjectivocray is a very interesting concept, which is well established in our society. RealityTokens hopes to bring all its benefits also to the blockchain world on many different levels with several beneficial and interesting applications.
+Give us some feedback here: https://gitter.im/realitykeys/token
