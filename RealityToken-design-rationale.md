@@ -183,9 +183,11 @@ As noted above subchain's smart contracts need to satisfy some requirements. Sin
 Blockchains can be used to motivate people to do illegal stuff in the physical world, buy bribing them with money. If there is some bribe like this posted, the RealityToken community is called upon to use their power of subjectivocracy to manipulate the information flow, so that the malicious person loses the money used to bribe other people. While it must be ensured that the illegal stuff is not happening. Also, the money stolen via subjectivocracy form the attacker should be spent on some reputable charity.
 
 
-## Scalable subchains with Plasma-technology.
+## Scalable subchains.
 
 Nearly all mentioned applications of RealityTokens need to lock down many RealityTokens in some smart contracts by having an agreement with an unknown another party. These applications are not well suited for the Plasma-technology, since the escape to the mainchain in case of a data unavailability cannot be processed if the tokens are locked in some contract.
+
+Hence sharding will be required to have scalable RealityTokens.
 
 ## Conclusion
 Subjectivocray is a very interesting concept, which is well established in our society. RealityTokens hopes to bring all its benefits also to the blockchain world on many different levels with several beneficial and interesting applications.
