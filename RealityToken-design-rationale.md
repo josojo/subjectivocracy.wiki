@@ -1,6 +1,5 @@
-# Subjective consensus protocols for oracle solutions within "objectively" governed blockchains.
 
-## Oracle solutions
+## Subjective consensus protocols for oracle solutions
 
 Here I am giving a design rationale for a very decentralized oracle system providing real-world information for blockchain applications. The design is built with the ideas of subjectivocracy in mind by introducing RealityTokens. Basically, any oracle service can introduce information to this system and if this information is incorrect in one own subjective view, one introduces his own subjective information to the system on another branch of this RealityToken. Hence one RealityToken branch will always contain the subjectively correct information. But customers will only value the specific RealityToken branch, which has truthful information in their particular point of view. These basic ideas of subjectivocracy are modified a little in this design rationale to get a stable, reliable and user-friendly RealityToken, which will allow us to build many useful applications: all kind of derivatives, securities, insurances, and information markets. The power of subjectivocracy is that its process is very decentralized and hence very secure. Also, it does not force anybody into a particular system.
 
